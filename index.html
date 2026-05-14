@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auréline Motors — Extraordinary Journeys</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ============ TOP UTILITY BAR ============ -->
+    <div class="utility-bar">
+        <div class="util-inner">
+            <a href="#" class="util-link">Locate a Retailer</a>
+            <a href="#" class="util-link">Owners</a>
+            <a href="#" class="util-link">Press</a>
+            <a href="#" class="util-link">Careers</a>
+            <a href="#" class="util-link">English (UK) <span class="caret">▾</span></a>
+        </div>
+    </div>
+
+    <!-- ============ MAIN NAVIGATION ============ -->
+    <header class="main-nav" id="mainNav">
+        <div class="nav-inner">
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <a href="#" class="brand-mark">
+                <span class="brand-symbol">A</span>
+                <span class="brand-name">AURÉLINE</span>
+            </a>
+
+            <nav class="primary-links">
+                <a href="#models">Models</a>
+                <a href="#bespoke">Mulliner</a>
+                <a href="#heritage">Heritage</a>
+                <a href="#world">The World of Auréline</a>
+                <a href="#configurator">Configure</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" aria-label="Search">⌕</button>
+                <a href="#configurator" class="nav-cta">Build Yours</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============ FULLSCREEN MENU OVERLAY ============ -->
+    <div class="menu-overlay" id="menuOverlay">
+        <div class="menu-inner">
+            <div class="menu-col">
+                <span class="menu-label">Our Models</span>
+                <a href="#">Continental GT</a>
+                <a href="#">Flying Spur</a>
+                <a href="#">Bentayga</a>
+                <a href="#">Mulsanne Heritage</a>
+                <a href="#">Aurora Concept</a>
+            </div>
+            <div class="menu-col">
+                <span class="menu-label">Experience</span>
+                <a href="#">Mulliner Atelier</a>
+                <a href="#">The Driving Academy</a>
+                <a href="#">Pre-Owned</a>
+                <a href="#">Events & Patronage</a>
+            </div>
+            <div class="menu-col">
+                <span class="menu-label">Ownership</span>
+                <a href="#">Service</a>
+                <a href="#">Warranty</a>
+                <a href="#">Lifestyle Collection</a>
+                <a href="#">Locate a Retailer</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+        <div class="hero-media">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=2400&q=80"
+                 alt="Luxury grand tourer at dusk on a coastal road"
+                 class="hero-image">
+            <div class="hero-vignette"></div>
+        </div>
+
+        <div class="hero-content">
+            <span class="hero-eyebrow">The New Continental Grand Tourer</span>
+            <h1 class="hero-title">
+                A Century<br>
+                <em>Refined.</em>
+            </h1>
+            <p class="hero-sub">Hand-built in our atelier. Engineered for the open road. The next chapter of the marque begins now.</p>
+            <div class="hero-cta-row">
+                <a href="#models" class="btn btn-primary">Discover the Range</a>
+                <a href="#film" class="btn btn-ghost">
+                    <span class="play-dot">▶</span> Watch the Film
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-scroll-cue">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ============ ANNOUNCEMENT STRIP ============ -->
+    <section class="announce-strip">
+        <div class="announce-inner">
+            <span class="announce-tag">New</span>
+            <p>Introducing the Aurora — our first all-electric grand tourer. Deliveries commence late 2026.</p>
+            <a href="#" class="announce-link">Register Interest →</a>
+        </div>
+    </section>
+
+    <!-- ============ THE MODEL RANGE ============ -->
+    <section class="models" id="models">
+        <div class="section-header">
+            <span class="section-eyebrow">— The Range</span>
+            <h2 class="section-title">A Motor Car for<br>Every Journey</h2>
+        </div>
+
+        <div class="model-grid">
+
+            <article class="model-card">
+                <div class="model-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=80" alt="Continental GT grand tourer">
+                </div>
+                <div class="model-meta">
+                    <span class="model-cat">Grand Tourer</span>
+                    <h3>Continental GT</h3>
+                    <p class="model-price">From £224,500</p>
+                    <a href="#" class="model-link">Explore →</a>
+                </div>
+            </article>
+
+            <article class="model-card">
+                <div class="model-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1600&q=80" alt="Flying Spur luxury saloon">
+                </div>
+                <div class="model-meta">
+                    <span class="model-cat">Luxury Saloon</span>
+                    <h3>Flying Spur</h3>
+                    <p class="model-price">From £198,900</p>
+                    <a href="#" class="model-link">Explore →</a>
+                </div>
+            </article>
+
+            <article class="model-card">
+                <div class="model-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=1600&q=80" alt="Bentayga luxury SUV">
+                </div>
+                <div class="model-meta">
+                    <span class="model-cat">Luxury SUV</span>
+                    <h3>Bentayga</h3>
+                    <p class="model-price">From £182,400</p>
+                    <a href="#" class="model-link">Explore →</a>
+                </div>
+            </article>
+
+            <article class="model-card">
+                <div class="model-image-wrap">
+                    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80" alt="Heritage classic motor car">
+                </div>
+                <div class="model-meta">
+                    <span class="model-cat">Heritage Restoration</span>
+                    <h3>Mulsanne Heritage</h3>
+                    <p class="model-price">By commission</p>
+                    <a href="#" class="model-link">Explore →</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ============ BIG FEATURE: AURORA ============ -->
+    <section class="feature-aurora" id="film">
+        <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?auto=format&fit=crop&w=2400&q=80" alt="Concept electric grand tourer">
+        </div>
+        <div class="feature-overlay">
+            <span class="hero-eyebrow light">Concept Reveal</span>
+            <h2 class="feature-title">Aurora.<br><em>The future, hand-built.</em></h2>
+            <p class="feature-text">782 bhp of silent locomotion. A cabin shaped from a single piece of British walnut. Aurora is our statement of intent — that luxury and electrification are not a compromise, but a confluence.</p>
+            <a href="#" class="btn btn-primary">Discover Aurora</a>
+        </div>
+    </section>
+
+    <!-- ============ MULLINER / BESPOKE ============ -->
+    <section class="bespoke" id="bespoke">
+        <div class="bespoke-text">
+            <span class="section-eyebrow">— Mulliner Atelier</span>
+            <h2 class="section-title light">Bespoke,<br>without limits.</h2>
+            <p>Every Auréline begins with a blank canvas. Choose from 56 standard paints, or commission a hue from the natural world — the blue of a kingfisher's wing, the patina of an heirloom watch. Our craftspeople will match it by hand.</p>
+            <ul class="bespoke-stats">
+                <li><strong>56</strong><span>Standard exterior paints</span></li>
+                <li><strong>∞</strong><span>Bespoke colour matches</span></li>
+                <li><strong>15</strong><span>Hides per interior</span></li>
+                <li><strong>132h</strong><span>Of craftsmanship per car</span></li>
+            </ul>
+            <a href="#" class="btn btn-outline-light">Commission Yours</a>
+        </div>
+        <div class="bespoke-media">
+            <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?auto=format&fit=crop&w=1600&q=80" alt="Leather upholstery craftsmanship">
+        </div>
+    </section>
+
+    <!-- ============ HERITAGE STRIP ============ -->
+    <section class="heritage" id="heritage">
+        <div class="heritage-inner">
+            <span class="section-eyebrow">— Since 1925</span>
+            <h2 class="section-title">A century of<br><em>extraordinary journeys.</em></h2>
+            <div class="heritage-grid">
+                <div class="heritage-block">
+                    <span class="big-year">1925</span>
+                    <p>Founded in a small workshop in Cricklewood. A vision of motor cars built without compromise.</p>
+                </div>
+                <div class="heritage-block">
+                    <span class="big-year">1952</span>
+                    <p>The Continental enters production — a name that will define grand touring for generations.</p>
+                </div>
+                <div class="heritage-block">
+                    <span class="big-year">2003</span>
+                    <p>A new era begins in Crewe. The marque is reborn for the modern world.</p>
+                </div>
+                <div class="heritage-block">
+                    <span class="big-year">2026</span>
+                    <p>Aurora reveals the road ahead — silent, electric, and unmistakably Auréline.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ STORIES / JOURNAL ============ -->
+    <section class="stories" id="world">
+        <div class="section-header">
+            <span class="section-eyebrow">— The World of Auréline</span>
+            <h2 class="section-title">Stories from<br>the marque.</h2>
+        </div>
+
+        <div class="story-grid">
+            <a href="#" class="story-card">
+                <div class="story-img"><img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=1200&q=80" alt="Driver at coastal vista"></div>
+                <span class="story-cat">Journeys</span>
+                <h3>Three days along the Amalfi coast in the new Continental GT.</h3>
+            </a>
+            <a href="#" class="story-card">
+                <div class="story-img"><img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=1200&q=80" alt="Atelier craftsmanship"></div>
+                <span class="story-cat">Craft</span>
+                <h3>Inside the wood shop: how a single veneer takes 38 hours to perfect.</h3>
+            </a>
+            <a href="#" class="story-card">
+                <div class="story-img"><img src="https://images.unsplash.com/photo-1610918671935-4ad5c89cabd6?auto=format&fit=crop&w=1200&q=80" alt="Vintage motor car"></div>
+                <span class="story-cat">Heritage</span>
+                <h3>The 1929 Speed Six returns to Le Mans for the centenary tour.</h3>
+            </a>
+        </div>
+    </section>
+
+    <!-- ============ CONFIGURATOR CTA ============ -->
+    <section class="config-cta" id="configurator">
+        <div class="config-inner">
+            <h2 class="section-title light">Begin your<br><em>commission.</em></h2>
+            <p>Specify your motor car down to the last stitch. Our configurator allows you to explore over 46 billion combinations.</p>
+            <a href="#" class="btn btn-primary large">Open the Configurator</a>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-col footer-brand">
+                <span class="brand-symbol large">A</span>
+                <p>Auréline Motors Ltd.<br>Crewe, England.<br>Est. 1925.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Models</h4>
+                <a href="#">Continental GT</a>
+                <a href="#">Flying Spur</a>
+                <a href="#">Bentayga</a>
+                <a href="#">Aurora</a>
+                <a href="#">Heritage</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Ownership</h4>
+                <a href="#">Service</a>
+                <a href="#">Warranty</a>
+                <a href="#">Pre-Owned</a>
+                <a href="#">Owner's App</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>The Company</h4>
+                <a href="#">Heritage</a>
+                <a href="#">Press Room</a>
+                <a href="#">Sustainability</a>
+                <a href="#">Careers</a>
+                <a href="#">Investor Relations</a>
+            </div>
+
+            <div class="footer-col">
+                <h4>Connect</h4>
+                <a href="#">Instagram</a>
+                <a href="#">YouTube</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Newsletter</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 Auréline Motors Ltd. All rights reserved.</span>
+            <div class="footer-legal">
+                <a href="#">Cookies</a>
+                <a href="#">Privacy</a>
+                <a href="#">Legal</a>
+                <a href="#">Accessibility</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
